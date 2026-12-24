@@ -1,0 +1,30 @@
+{
+    "version": "4.3.1",
+    "description": "Native Rust Dynamic Island & Desktop Notch for Windows 11 — 1.3 MB, ~15 MB RAM, 360Hz Direct2D, Per-App Audio Mixer, File Shelf, Interactive Pomodoro Focus Wheel, Multi-Sport Live Scores & Auto-Hide in Games.",
+    "homepage": "https://github.com/HANDOFLORDD/onyx",
+    "license": "GPL-3.0-or-later",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/HANDOFLORDD/onyx/releases/download/v4.3.1/Onyx-v4.3.1-win64-portable.zip",
+            "hash": "225fbdc05de8316c6a70b3f120fc1970a794dc601aee4c7e7ff6f95d72423ae9"
+        }
+    },
+    "bin": "onyx.exe",
+    "shortcuts": [
+        [
+            "onyx.exe",
+            "Onyx"
+        ]
+    ],
+    "checkver": "github",
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/HANDOFLORDD/onyx/releases/download/v$version/Onyx-v$version-win64-portable.zip",
+                "hash": {
+                    "url": "https://github.com/HANDOFLORDD/onyx/releases/download/v$version/SHA256SUMS.txt"
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,30 @@
+{
+    "version": "1.0.6",
+    "description": "Ultra-lightweight, zero-login, zero-telemetry native Rust desktop client for Stremio addons — 3-4x faster startup, ~92% less idle RAM, Obsidian OLED UI.",
+    "homepage": "https://github.com/HANDOFLORDD/rustystreams",
+    "license": "GPL-3.0-only",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/HANDOFLORDD/rustystreams/releases/download/v1.0.6/RustyStreams-v1.0.6-win64-portable.zip",
+            "hash": "de46154d5ca5763aafdd5cea832cc6e9d32fc5961aae6b22feed514d2b27db74"
+        }
+    },
+    "bin": "rustystreams.exe",
+    "shortcuts": [
+        [
+            "rustystreams.exe",
+            "RustyStreams"
+        ]
+    ],
+    "checkver": "github",
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/HANDOFLORDD/rustystreams/releases/download/v$version/RustyStreams-v$version-win64-portable.zip",
+                "hash": {
+                    "url": "https://github.com/HANDOFLORDD/rustystreams/releases/download/v$version/SHA256SUMS.txt"
+                }
+            }
+        }
+    }
+}
