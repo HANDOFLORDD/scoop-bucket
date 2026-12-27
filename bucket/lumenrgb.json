@@ -1,0 +1,32 @@
+{
+    "version": "2.0.1",
+    "description": "Ultra-lightweight pure-Rust SignalRGB & iCUE alternative for Windows — 708+ native USB HID RGB devices, 4 DDR4/DDR5 SMBus RAM families via anti-cheat safe PawnIO, ~2-5 MB tray RAM, 0.0% static CPU.",
+    "homepage": "https://handoflordd.github.io/#lumenrgb",
+    "license": "GPL-3.0-or-later",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/HANDOFLORDD/lumenrgb/releases/download/v2.0.1/LumenRGB-v2.0.1-win64-portable.zip",
+            "hash": "bba14864420e1305d1ce98815903a407b1cc4d9600cd807b276af1bca4bb8534"
+        }
+    },
+    "bin": "lumenrgb.exe",
+    "shortcuts": [
+        [
+            "lumenrgb.exe",
+            "LumenRGB"
+        ]
+    ],
+    "checkver": {
+        "github": "https://github.com/HANDOFLORDD/lumenrgb"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/HANDOFLORDD/lumenrgb/releases/download/v$version/LumenRGB-v$version-win64-portable.zip",
+                "hash": {
+                    "url": "https://github.com/HANDOFLORDD/lumenrgb/releases/download/v$version/SHA256SUMS.txt"
+                }
+            }
+        }
+    }
+}

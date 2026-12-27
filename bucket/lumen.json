@@ -1,28 +1,30 @@
 {
-    "version": "1.0.0",
-    "description": "Free, open-source PC RGB lighting controller for Windows (Fans, RAM, Motherboards, Keyboards, Mice) built in pure Rust — lightweight SignalRGB / iCUE / OpenRGB alternative.",
-    "homepage": "https://github.com/HANDOFLORDD/lumen",
+    "version": "2.0.1",
+    "description": "LumenRGB (formerly Lumen) — Ultra-lightweight pure-Rust SignalRGB & iCUE alternative for Windows (708+ devices, PawnIO SMBus RAM, ~2-5 MB tray RAM). Compatibility alias for lumenrgb.",
+    "homepage": "https://handoflordd.github.io/#lumenrgb",
     "license": "GPL-3.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/HANDOFLORDD/lumen/releases/download/v1.0.0/Lumen-windows-x64.zip",
-            "hash": "deb170e1e991b37afc4becce29f81574dbca72d549ce1c65a12a3c66661d7647"
+            "url": "https://github.com/HANDOFLORDD/lumenrgb/releases/download/v2.0.1/LumenRGB-v2.0.1-win64-portable.zip",
+            "hash": "bba14864420e1305d1ce98815903a407b1cc4d9600cd807b276af1bca4bb8534"
         }
     },
-    "bin": "lumen.exe",
+    "bin": "lumenrgb.exe",
     "shortcuts": [
         [
-            "lumen.exe",
-            "Lumen"
+            "lumenrgb.exe",
+            "LumenRGB"
         ]
     ],
-    "checkver": "github",
+    "checkver": {
+        "github": "https://github.com/HANDOFLORDD/lumenrgb"
+    },
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/HANDOFLORDD/lumen/releases/download/v$version/Lumen-windows-x64.zip",
+                "url": "https://github.com/HANDOFLORDD/lumenrgb/releases/download/v$version/LumenRGB-v$version-win64-portable.zip",
                 "hash": {
-                    "url": "https://github.com/HANDOFLORDD/lumen/releases/download/v$version/SHA256SUMS.txt"
+                    "url": "https://github.com/HANDOFLORDD/lumenrgb/releases/download/v$version/SHA256SUMS.txt"
                 }
             }
         }

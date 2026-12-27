@@ -1,12 +1,13 @@
 {
-    "version": "1.0.6",
-    "description": "Ultra-lightweight, zero-login, zero-telemetry native Rust desktop client for Stremio addons — 3-4x faster startup, ~92% less idle RAM, Obsidian OLED UI.",
-    "homepage": "https://github.com/HANDOFLORDD/rustystreams",
+    "version": "1.0.9",
+    "description": "Ultra-lightweight, zero-login, zero-telemetry native Rust + Slint + libmpv desktop client for Stremio addons — 3-4x faster startup, ~92% less idle RAM, Obsidian OLED UI.",
+    "homepage": "https://handoflordd.github.io/#rustystreams",
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/HANDOFLORDD/rustystreams/releases/download/v1.0.6/RustyStreams-v1.0.6-win64-portable.zip",
-            "hash": "de46154d5ca5763aafdd5cea832cc6e9d32fc5961aae6b22feed514d2b27db74"
+            "url": "https://github.com/HANDOFLORDD/rustystreams/releases/download/v1.0.9/RustyStreams-v1.0.9-win64-portable.zip",
+            "hash": "41d4674673975014153d9ace443742e088928775a9848b8d1e4841a615e4617d",
+            "extract_dir": "RustyStreams-v1.0.9-win64"
         }
     },
     "bin": "rustystreams.exe",
@@ -16,11 +17,14 @@
             "RustyStreams"
         ]
     ],
-    "checkver": "github",
+    "checkver": {
+        "github": "https://github.com/HANDOFLORDD/rustystreams"
+    },
     "autoupdate": {
         "architecture": {
             "64bit": {
                 "url": "https://github.com/HANDOFLORDD/rustystreams/releases/download/v$version/RustyStreams-v$version-win64-portable.zip",
+                "extract_dir": "RustyStreams-v$version-win64",
                 "hash": {
                     "url": "https://github.com/HANDOFLORDD/rustystreams/releases/download/v$version/SHA256SUMS.txt"
                 }
