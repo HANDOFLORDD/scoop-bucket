@@ -1,13 +1,13 @@
 {
-    "version": "1.0.10",
-    "description": "Ultra-lightweight, zero-login, zero-telemetry native Rust + Slint + libmpv desktop client for Stremio addons — ~100-155 MB active 1080p playback RAM, 17ms libmpv startup, Obsidian OLED UI.",
+    "version": "1.0.12",
+    "description": "Native Rust Windows client for Stremio addons — 10x less RAM (~100 MB on 4K HDR10), 200x lighter idle, 40x faster startup, zero login, zero telemetry.",
     "homepage": "https://handoflordd.github.io/#rustystreams",
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/HANDOFLORDD/rustystreams/releases/download/v1.0.10/RustyStreams-v1.0.10-win64-portable.zip",
-            "hash": "cf9bc4459e0ced31acd7195020ec663a21f31c02c8e9e421226417fd458263fa",
-            "extract_dir": "RustyStreams-v1.0.10-win64"
+            "url": "https://github.com/HANDOFLORDD/rustystreams/releases/download/v1.0.12/RustyStreams-v1.0.12-win64-portable.zip",
+            "hash": "e01948bc85f9bfe4902f28b8f4e96900dc8d1be77957bb47d2d3cfd1452677ad",
+            "extract_dir": "RustyStreams-v1.0.12-win64"
         }
     },
     "bin": "rustystreams.exe",
