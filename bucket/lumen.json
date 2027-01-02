@@ -1,12 +1,12 @@
 {
-    "version": "2.1.0",
-    "description": "LumenRGB (formerly Lumen) — Ultra-lightweight pure-Rust SignalRGB & iCUE alternative for Windows (708+ devices, PawnIO SMBus RAM, ~2-5 MB tray RAM). Compatibility alias for lumenrgb.",
+    "version": "2.2.0",
+    "description": "LumenRGB (formerly Lumen) — Ultra-lightweight pure-Rust SignalRGB & iCUE alternative for Windows (1,350+ native RGB devices, NVIDIA GPUs via nvapi64.dll, 6 PawnIO SMBus RAM families, WLED/Govee/WiZ LAN, ~2-5 MB tray RAM). Compatibility alias for lumenrgb.",
     "homepage": "https://handoflordd.github.io/#lumenrgb",
     "license": "GPL-3.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/HANDOFLORDD/lumenrgb/releases/download/v2.1.0/LumenRGB-v2.1.0-win64-portable.zip",
-            "hash": "6ec063a1769d19c67b0f96bb5f6952e57660af7f76a344364a550a812c92f8fd"
+            "url": "https://github.com/HANDOFLORDD/lumenrgb/releases/download/v2.2.0/LumenRGB-v2.2.0-win64-portable.zip",
+            "hash": "89d198009cbce7ff94bc43303708f8386cd6a62c30a0985d54229b6b7925a86d"
         }
     },
     "bin": "lumenrgb.exe",
